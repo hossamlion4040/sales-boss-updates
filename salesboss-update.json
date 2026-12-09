@@ -1,0 +1,15 @@
+{
+  "product": "salesboss",
+  "android": {
+    "code": 23,
+    "name": "2.0.2",
+    "url": "https://raw.githubusercontent.com/hossamlion4040/sales-boss-updates/main/SalesBoss-2.0.2.apk",
+    "notes": "تحديثات وإصلاحات"
+  },
+  "windows": {
+    "code": 23,
+    "name": "2.0.2",
+    "url": "",
+    "notes": "تحديثات وإصلاحات"
+  }
+}
