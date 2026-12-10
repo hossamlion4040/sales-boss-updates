@@ -1,0 +1,15 @@
+{
+ "product": "salesboss",
+ "android": {
+  "code": 39,
+  "name": "2.0.5",
+  "url": "https://raw.githubusercontent.com/hossamlion4040/sales-boss-updates/main/SalesBoss-2.0.5.apk",
+  "notes": "كاميرا مسح أوضح وإصلاحات"
+ },
+ "windows": {
+  "code": 39,
+  "name": "2.0.5",
+  "url": "",
+  "notes": "كاميرا مسح أوضح وإصلاحات"
+ }
+}
